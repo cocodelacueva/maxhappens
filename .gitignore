@@ -1,0 +1,16 @@
+# Scripts temporales
+extract_posts.py
+
+# Carpeta de posts individuales
+posts/
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# Editores
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
